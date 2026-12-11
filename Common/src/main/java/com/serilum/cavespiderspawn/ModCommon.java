@@ -2,8 +2,8 @@ package com.serilum.cavespiderspawn;
 
 import com.serilum.cavespiderspawn.config.ConfigHandler;
 import com.serilum.cavespiderspawn.util.Reference;
-import com.natamus.collective.globalcallbacks.ConfigCallback;
-import com.natamus.collective.objects.SAMObject;
+import com.serilum.collective.globalcallbacks.ConfigCallback;
+import com.serilum.collective.objects.SAMObject;
 import net.minecraft.world.entity.EntityTypes;
 
 public class ModCommon {
